@@ -143,11 +143,13 @@ ExRes，扩展结果
 
 ### 电路图
 
-<img src="C:\Users\22876\AppData\Roaming\Typora\typora-user-images\image-20251218194849703.png" alt="image-20251218194849703" style="zoom: 33%;" />
+<img src="img\image-20251224110410490.png" alt="image-20251224110410490" style="zoom: 60%;" />
+
+<img src="img\image-20251218194849703.png" alt="image-20251218194849703" style="zoom: 33%;" />
 
 ### 工程结构
 
-<img src="C:\Users\22876\AppData\Roaming\Typora\typora-user-images\image-20251218194912299.png" alt="image-20251218194912299" style="zoom:50%;" />
+<img src="img\image-20251218194912299.png" alt="image-20251218194912299" style="zoom:50%;" />
 
 
 
@@ -234,7 +236,7 @@ halt：EN=0，PC 停止更新（保持 0x34），CPU 停机
 
 运行信息如下：
 
-<img src="C:\Users\22876\AppData\Roaming\Typora\typora-user-images\image-20251223101252800.png" alt="image-20251223101252800" style="zoom: 50%;" />
+<img src="img\image-20251223101252800.png" alt="image-20251223101252800" style="zoom: 50%;" />
 
 - ControlUnit：I 型，加法；RegDst=1，ALUSrc=1，Extend=1(符号扩展)，ALUOp=ADD，MemRead=0，MemWrite=0，Mem2Reg=0，RegWrite=1，PCSrc=00，EN=1
 - RegisterFile：读 $0=0，$rt=$8
@@ -248,7 +250,7 @@ halt：EN=0，PC 停止更新（保持 0x34），CPU 停机
 
 运行信息如下：
 
-<img src="C:\Users\22876\AppData\Roaming\Typora\typora-user-images\image-20251223101317714.png" alt="image-20251223101317714" style="zoom:50%;" />
+<img src="img\image-20251223101317714.png" alt="image-20251223101317714" style="zoom:50%;" />
 
 - 控制与数据流同上，imm=3 → $t1=3
 - PC：Next=0x08
@@ -257,7 +259,7 @@ halt：EN=0，PC 停止更新（保持 0x34），CPU 停机
 
 运行信息如下：
 
-<img src="C:\Users\22876\AppData\Roaming\Typora\typora-user-images\image-20251223101341809.png" alt="image-20251223101341809" style="zoom: 50%;" />
+<img src="img\image-20251223101341809.png" alt="image-20251223101341809" style="zoom: 50%;" />
 
 - ControlUnit：R 型；RegDst=0，ALUSrc=0，ALUOp=ADD，RegWrite=1，Mem2Reg=0，PCSrc=00
 - RegisterFile：ReadA=$t0=5，ReadB=$t1=3，WriteReg=$rd=$10
@@ -269,7 +271,7 @@ halt：EN=0，PC 停止更新（保持 0x34），CPU 停机
 
 运行信息如下：
 
-<img src="C:\Users\22876\AppData\Roaming\Typora\typora-user-images\image-20251223101409936.png" alt="image-20251223101409936" style="zoom: 50%;" />
+<img src="img\image-20251223101409936.png" alt="image-20251223101409936" style="zoom: 50%;" />
 
 - ControlUnit：R 型；ALUOp=SUB
 - ALU：5-3=2，Zero=0
@@ -280,7 +282,7 @@ halt：EN=0，PC 停止更新（保持 0x34），CPU 停机
 
 运行信息如下：
 
-<img src="C:\Users\22876\AppData\Roaming\Typora\typora-user-images\image-20251223101431704.png" alt="image-20251223101431704" style="zoom:50%;" />
+<img src="img\image-20251223101431704.png" alt="image-20251223101431704" style="zoom:50%;" />
 
 R 型；ALUOp=AND；ALU：5&3=1；写回 $t4=1；PC+4=0x14
 
@@ -288,7 +290,7 @@ R 型；ALUOp=AND；ALU：5&3=1；写回 $t4=1；PC+4=0x14
 
 运行信息如下：
 
-<img src="C:\Users\22876\AppData\Roaming\Typora\typora-user-images\image-20251223101545928.png" alt="image-20251223101545928" style="zoom:50%;" />
+<img src="img\image-20251223101545928.png" alt="image-20251223101545928" style="zoom:50%;" />
 
 R 型；ALUOp=OR；ALU：5|3=7；写回 $t5=7；PC+4=0x18
 
@@ -296,7 +298,7 @@ R 型；ALUOp=OR；ALU：5|3=7；写回 $t5=7；PC+4=0x18
 
 运行信息如下：
 
-<img src="C:\Users\22876\AppData\Roaming\Typora\typora-user-images\image-20251223101605085.png" alt="image-20251223101605085" style="zoom:50%;" />
+<img src="img\image-20251223101605085.png" alt="image-20251223101605085" style="zoom:50%;" />
 
 - R 型；ALUOp=SLT（有符号比较）
 - ALU：3 < 5 → 1；写回 $t6=1；PC+4=0x1C
@@ -305,7 +307,7 @@ R 型；ALUOp=OR；ALU：5|3=7；写回 $t5=7；PC+4=0x18
 
 运行信息如下：
 
-<img src="C:\Users\22876\AppData\Roaming\Typora\typora-user-images\image-20251223101625551.png" alt="image-20251223101625551" style="zoom:50%;" />
+<img src="img\image-20251223101625551.png" alt="image-20251223101625551" style="zoom:50%;" />
 
 - I 型存储；RegWrite=0，MemWrite=1，MemRead=0，ALUSrc=1，Extend=1，ALUOp=ADD，PCSrc=00
 - 地址生成：ALU=0 + 0 = 0
@@ -316,7 +318,7 @@ R 型；ALUOp=OR；ALU：5|3=7；写回 $t5=7；PC+4=0x18
 
 运行信息如下：
 
-<img src="C:\Users\22876\AppData\Roaming\Typora\typora-user-images\image-20251223101640192.png" alt="image-20251223101640192" style="zoom:50%;" />
+<img src="img\image-20251223101640192.png" alt="image-20251223101640192" style="zoom:50%;" />
 
 - I 型加载；RegDst=1，RegWrite=1，MemRead=1，MemWrite=0，ALUSrc=1，Extend=1，ALUOp=ADD，Mem2Reg=1
 - 地址生成：ALU=0 + 0 = 0
@@ -328,7 +330,7 @@ R 型；ALUOp=OR；ALU：5|3=7；写回 $t5=7；PC+4=0x18
 
 运行信息如下：
 
-<img src="C:\Users\22876\AppData\Roaming\Typora\typora-user-images\image-20251223101657067.png" alt="image-20251223101657067" style="zoom:50%;" />
+<img src="img\image-20251223101657067.png" alt="image-20251223101657067" style="zoom:50%;" />
 
 - 分支；RegWrite=0，MemRead=0，MemWrite=0，ALUSrc=0，Extend=1，ALUOp=SUB
 - ALU：8-8=0 → Zero=1
@@ -343,7 +345,7 @@ R 型；ALUOp=OR；ALU：5|3=7；写回 $t5=7；PC+4=0x18
 
 运行信息如下：
 
-<img src="C:\Users\22876\AppData\Roaming\Typora\typora-user-images\image-20251223101713895.png" alt="image-20251223101713895" style="zoom:50%;" />
+<img src="img\image-20251223101713895.png" alt="image-20251223101713895" style="zoom:50%;" />
 
 - 跳转；RegWrite=0，MemRead/Write=0，PCSrc='b10=2
 - PCAdderDir：目标 = {PC+4[31:28], inst[25:0], 2’b00} = 13*4=0x34
@@ -357,7 +359,7 @@ R 型；ALUOp=OR；ALU：5|3=7；写回 $t5=7；PC+4=0x18
 
 运行信息如下：
 
-<img src="C:\Users\22876\AppData\Roaming\Typora\typora-user-images\image-20251223101730851.png" alt="image-20251223101730851" style="zoom:50%;" />
+<img src="img\image-20251223101730851.png" alt="image-20251223101730851" style="zoom:50%;" />
 
 - ControlUnit：EN=0，其余写使能清零
 - PC：因 EN=0 不再更新（PC 保持 0x34），CPU 停机
